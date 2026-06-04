@@ -1,0 +1,7 @@
+{
+"label":"Led4TspS",
+"icon":"icon.png",
+"iconsel":"icon.png",
+"launch":"launch.sh",
+"description":"RGB LED controller for TrimUI Smart Pro S (TG5050)"
+}
